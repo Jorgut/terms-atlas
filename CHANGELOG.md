@@ -1,0 +1,14 @@
+# Changelog
+
+## v1.1.0 — 2026-12-16
+
+- README 重写：30 秒上手（粘贴指令 / npx skills add / 命令行查词）、效果对照表、26 领域词数表
+- 新增 examples.md：设计空间、餐饮零售、软件工程三个完整示例
+- 新增 tools/search.py：零依赖命令行查词
+- 新增 skills/terms-atlas/ Agent Skill 安装包与 CONTRIBUTING.md
+- 许可确定为 MIT
+
+## v1.0.0 — 2026-12-16
+
+- 首版发布：3162 词、26 个一级领域、常用/非常用/偏门三层
+- data/terms.json 全量结构化词表 + domains/ 按领域词表 + SKILL.md agent 指令

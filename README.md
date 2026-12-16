@@ -3,41 +3,104 @@
 > 人类不用背，agent 替你选词。
 > Humans don't memorize jargon. Agents pick the right term.
 
-给 AI agent 用的全行业术语库。每个行业都有自己的行话：说不出那个词，就提不出准确需求。这个仓库把各行业常用、非常用、偏门的真实术语收成结构化词表，配上 agent 选用规则——你只说感觉，agent 负责翻译成专业语言。
+**3162 个术语 · 26 个行业领域 · 常用 / 非常用 / 偏门三层**
 
-## 这是什么
+每个行业都有自己的行话：说不出那个词，就提不出准确需求。Terms Atlas 把各行业的真实术语收成结构化词表，配上 agent 选用规则——你只说感觉，agent 负责翻译成专业语言。
 
-- **26 个一级领域**：设计与空间、建筑与室内、摄影与影像、产品与CMF、软件工程、AI与数据、医疗健康、生物医药、法律、金融与会计、工程与制造、能源与环保、农业与食品、餐饮与零售、物流与供应链、教育、媒体与出版、音乐与影视、体育与健身、旅游与酒店、房地产、汽车与交通、航空航天、化学与材料、时尚与美妆、游戏与动漫。
-- **三层收录**：常用（common）/ 非常用（uncommon）/ 偏门（obscure，真行话，不是编造）。
-- **每词六字段**：中文术语、英文术语、领域、一句话解释、层级、agent 选用提示。
-- **种子领域**：设计与空间，来自《AI时代设计术语手册》的实践——叫不出名字，就提不出需求。
+## 30 秒上手（三种方式，任选其一）
 
-## 结构
+### 方式一：直接把指令发给你的 agent（零安装）
+
+复制 [SKILL.md](SKILL.md) 全文，粘贴给 ChatGPT / Claude / 任意 AI 对话，然后说你的需求。它会按规则选词，输出选词理由 + 中英专业表述 + 验收清单。
+
+### 方式二：装成 Agent Skill（Claude Code / Cursor 等）
+
+```bash
+npx skills add Jorgut/terms-atlas
+```
+
+装好后不用记命令，正常说话就行：说“效果图高级一点”“接口稳定一点”，agent 会自己查词库选词。
+
+### 方式三：命令行查词
+
+```bash
+git clone https://github.com/Jorgut/terms-atlas.git
+cd terms-atlas
+python3 tools/search.py 逆光
+python3 tools/search.py --domain law --tier obscure
+python3 tools/search.py --list-domains
+```
+
+## 它解决什么问题
+
+| 你说的话 | agent 选的词 | 交付的表述 |
+|---|---|---|
+| 展厅效果图高级一点 | 轮廓逆光、长虹玻璃、环境光遮蔽 | 展品以轮廓逆光勾边，隔断用长虹玻璃，接触面加环境光遮蔽 |
+| 接口稳定一点 | 幂等性、熔断、可观测性 | 接口保证幂等，下游加熔断与超时重试，提供日志/指标/链路追踪 |
+| 店里想让人多停留 | 停留时长、打卡点、框景构图 | 以停留时长为指标，靠窗设框景打卡点 |
+
+更多完整示例见 [examples.md](examples.md)。
+
+## 词库结构
+
+每词六个字段：
+
+```json
+{
+  "zh": "轮廓逆光",
+  "en": "Rim Light",
+  "domain": "design-space",
+  "tier": "uncommon",
+  "definition": "从主体后侧勾勒边缘亮线的光。",
+  "agent_hint": "主体与背景需要分离时用。"
+}
+```
+
+三层收录：**常用 common**（保底沟通）· **非常用 uncommon**（显专业）· **偏门 obscure**（真行话，解决“说不出的那个细节”，不是编造）。
+
+## 26 个领域
+
+| 领域 | 词数 | 领域 | 词数 |
+|---|---|---|---|
+| 建筑与室内 architecture-interior | 127 | 媒体与出版 media-publishing | 124 |
+| AI 与数据 ai-data | 126 | 音乐与影视 music-film | 124 |
+| 设计与空间 design-space | 125 | 体育与健身 sports-fitness | 124 |
+| 软件工程 software-engineering | 125 | 旅游与酒店 travel-hotel | 124 |
+| 医疗健康 healthcare | 125 | 汽车与交通 automotive-transport | 124 |
+| 生物医药 biopharma | 125 | 航空航天 aerospace | 124 |
+| 能源与环保 energy-environment | 124 | 产品与 CMF product-cmf | 121 |
+| 教育 education | 124 | 物流与供应链 logistics-supply-chain | 121 |
+| 法律 law | 120 | 农业与食品 agriculture-food | 120 |
+| 游戏与动漫 games-anime | 120 | 金融与会计 finance-accounting | 119 |
+| 时尚与美妆 fashion-beauty | 119 | 摄影与影像 photography-imaging | 118 |
+| 房地产 real-estate | 118 | 化学与材料 chemistry-materials | 116 |
+| 餐饮与零售 hospitality-retail | 115 | 工程与制造 engineering-manufacturing | 110 |
+
+按领域阅读：[domains/](domains/) 目录，每领域一个 Markdown 文件。
+全量数据：[data/terms.json](data/terms.json)，可直接被程序/agent 读取。
+
+## 仓库结构
 
 ```
-data/terms.json      全量结构化词表
-domains/*.md         按领域拆分的人类可读词表
-SKILL.md             agent 指令：如何按领域选词、输出格式、验收清单
+SKILL.md                  agent 指令（复制粘贴就能用）
+skills/terms-atlas/       Agent Skill 安装包
+data/terms.json           全量结构化词表（3162 词）
+domains/*.md              26 个领域的人类可读词表
+examples.md               三个行业的完整使用示例
+tools/search.py           命令行查词（零依赖）
+stats-report.md           收录统计与 QA 报告
 ```
-
-## Agent 怎么用
-
-见 [SKILL.md](SKILL.md)。核心规则：禁止用“高级感、专业一点”这类不可执行形容词；先判定领域，再从词表选词，每词必须落到可观察特征，输出选词理由 + 可直接粘贴的专业表述 + 验收清单。
 
 ## 路线图
 
-- v1：26 领域首版收录，共 3162 词（常用1258/非常用1116/偏门788）。全行业穷尽不可能一版完成——每个行业认真收都是几千词量级，v1 是结构与种子，不是终点。
-- v1.x：按领域增补至每领域 300+ 词；补二级子领域（如医疗→影像/外科/护理）。
-- v2：每词补案例与反例、提示词模板；多语言对照扩展。
-- 长期：社区贡献新领域与偏门行话，维护者抽查定版。
+- **v1（当前）**：26 领域、3162 词（常用 1258 / 非常用 1116 / 偏门 788）。全行业穷尽不可能一版完成——每个行业认真收都是几千词量级，v1 是结构与种子。
+- **每日迭代**：每天自动扩词/质检/推送，词数持续增长；未覆盖领域（军事、保险精算、人力资源、市场营销、心理学等）陆续补齐。
+- **v2**：每词补案例与反例、提示词模板；跨领域多标签；二级子领域拆分。
 
-## 如何贡献
+## 贡献
 
-1. 按 `data/terms.json` 的字段格式提交新词（zh/en/domain/tier/definition/agent_hint）。
-2. 偏门词必须真实存在于该行业——附出处或使用场景，编造词会被拒绝。
-3. 解释原创一句话，不复制词典原文。
-4. 新领域先开 issue 讨论分类位置，避免与现有领域重叠。
+欢迎补词，尤其偏门行话。格式见 [CONTRIBUTING.md](CONTRIBUTING.md)：偏门词必须真实存在于该行业并附出处或使用场景，编造词会被拒绝。
 
 ## 许可
 
-待定（建仓时确定）。
+MIT。种子领域设计与空间来自《AI时代设计术语手册》的实践——叫不出名字，就提不出需求。
