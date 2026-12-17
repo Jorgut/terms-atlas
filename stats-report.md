@@ -1,13 +1,13 @@
 # 术语词库 Terms Atlas v1 统计报告
 
-日期：2026-12-16
+日期：2026-12-17（质检日更新）
 状态：收集阶段完成，仓库 Jorgut/terms-atlas。
 
 ## 总量
 
 - **总词数：3162**（原始收集 3224，跨领域去重移除 62）
 - 领域：26 个一级领域
-- 三层分布：常用 common 1258（39.8%）· 非常用 uncommon 1116（35.3%）· 偏门 obscure 788（24.9%）
+- 三层分布：常用 common 1258（39.8%）· 非常用 uncommon 1135（35.9%）· 偏门 obscure 769（24.3%）
 
 ## 分类体系与覆盖逻辑
 
@@ -22,14 +22,14 @@
 | 摄影与影像 | photography-imaging | 118 | 47 | 40 | 31 |
 | 产品与CMF | product-cmf | 121 | 46 | 44 | 31 |
 | 软件工程 | software-engineering | 125 | 50 | 44 | 31 |
-| AI与数据 | ai-data | 126 | 50 | 44 | 32 |
+| AI与数据 | ai-data | 126 | 50 | 50 | 26 |
 | 医疗健康 | healthcare | 125 | 50 | 44 | 31 |
 | 生物医药 | biopharma | 125 | 50 | 44 | 31 |
 | 法律 | law | 120 | 48 | 42 | 30 |
 | 金融与会计 | finance-accounting | 119 | 47 | 42 | 30 |
 | 工程与制造 | engineering-manufacturing | 110 | 43 | 39 | 28 |
 | 能源与环保 | energy-environment | 124 | 49 | 44 | 31 |
-| 农业与食品 | agriculture-food | 120 | 48 | 42 | 30 |
+| 农业与食品 | agriculture-food | 120 | 48 | 50 | 22 |
 | 餐饮与零售 | hospitality-retail | 115 | 48 | 37 | 30 |
 | 物流与供应链 | logistics-supply-chain | 121 | 46 | 44 | 31 |
 | 教育 | education | 124 | 50 | 43 | 31 |
@@ -39,7 +39,7 @@
 | 旅游与酒店 | travel-hotel | 124 | 49 | 44 | 31 |
 | 房地产 | real-estate | 118 | 45 | 42 | 31 |
 | 汽车与交通 | automotive-transport | 124 | 49 | 44 | 31 |
-| 航空航天 | aerospace | 124 | 49 | 44 | 31 |
+| 航空航天 | aerospace | 124 | 49 | 49 | 26 |
 | 化学与材料 | chemistry-materials | 116 | 49 | 44 | 23 |
 | 时尚与美妆 | fashion-beauty | 119 | 48 | 42 | 29 |
 | 游戏与动漫 | games-anime | 120 | 48 | 42 | 30 |
@@ -68,3 +68,11 @@
 - files/SKILL.md agent 选词指令草稿
 - files/stats-report.md 本报告
 - hidden_files/raw/*.json 各领域原始收集；hidden_files/SPEC.md 规范；hidden_files/merge.py 合并脚本
+
+## 2026-12-17 质检日（周四）
+
+- 抽查：aerospace / agriculture-food / ai-data 三领域偏门层各 10 条（固定种子 20261217），30 条均为真实术语，无编造。
+- 层级修正 19 条（偏门→非常用）：翼梢小翼、载荷因数、总压、诱导阻力、前缘缝翼；拔节期、孕穗期、超高压加工、淀粉糊化、水分活度、酸价、过氧化值、春化；涌现能力、键值缓存、梯度爆炸、灾难性遗忘、越狱、提示注入。理由：均为教材核心概念或已进入公众讨论，不属偏门行话。
+- 译法/解释修正 4 条：边条 en 补缩写 LERX；废阻力解释补「又称寄生阻力」；控旺 en 由 vigor control 改 growth control（FAO AGROVOC 生长控制对应词）；影子模型解释改为攻击者训练的替代模型。
+- 跨领域重复：中文同名 21 组、英文同名 44 组。多数为合理多义（镜头 lens/shot、高光 highlights/highlighter 等）；真同义多标签候选（用户体验、坪效、户型、表面处理、钣金、受试者工作特征曲线、充电桩、仓储、补货、缺货、配音、拼团等）留待结构日做多领域标签，不删除。
+- 待补：农业与食品偏门层降至 22 条，下个扩词日优先补偏门真行话。
