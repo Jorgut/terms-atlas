@@ -3,7 +3,7 @@
 > 人类不用背，agent 替你选词。
 > Humans don't memorize jargon. Agents pick the right term.
 
-**3162 个术语 · 26 个行业领域 · 常用 / 非常用 / 偏门三层**
+**3262 个术语 · 28 个行业领域 · 常用 / 非常用 / 偏门三层**
 
 每个行业都有自己的行话：说不出那个词，就提不出准确需求。Terms Atlas 把各行业的真实术语收成结构化词表，配上 agent 选用规则——你只说感觉，agent 负责翻译成专业语言。
 
@@ -58,7 +58,7 @@ python3 tools/search.py --list-domains
 
 三层收录：**常用 common**（保底沟通）· **非常用 uncommon**（显专业）· **偏门 obscure**（真行话，解决“说不出的那个细节”，不是编造）。
 
-## 26 个领域
+## 28 个领域
 
 | 领域 | 词数 | 领域 | 词数 |
 |---|---|---|---|
@@ -75,6 +75,7 @@ python3 tools/search.py --list-domains
 | 时尚与美妆 fashion-beauty | 119 | 摄影与影像 photography-imaging | 118 |
 | 房地产 real-estate | 118 | 化学与材料 chemistry-materials | 116 |
 | 餐饮与零售 hospitality-retail | 115 | 工程与制造 engineering-manufacturing | 110 |
+| 心理学 psychology | 50 | 人力资源 human-resources | 50 |
 
 按领域阅读：[domains/](domains/) 目录，每领域一个 Markdown 文件。
 全量数据：[data/terms.json](data/terms.json)，可直接被程序/agent 读取。
@@ -84,8 +85,8 @@ python3 tools/search.py --list-domains
 ```
 SKILL.md                  agent 指令（复制粘贴就能用）
 skills/terms-atlas/       Agent Skill 安装包
-data/terms.json           全量结构化词表（3162 词）
-domains/*.md              26 个领域的人类可读词表
+data/terms.json           全量结构化词表（3262 词）
+domains/*.md              28 个领域的人类可读词表
 examples.md               三个行业的完整使用示例
 tools/search.py           命令行查词（零依赖）
 stats-report.md           收录统计与 QA 报告
@@ -93,8 +94,8 @@ stats-report.md           收录统计与 QA 报告
 
 ## 路线图
 
-- **v1（当前）**：26 领域、3162 词（常用 1258 / 非常用 1135 / 偏门 769）。全行业穷尽不可能一版完成——每个行业认真收都是几千词量级，v1 是结构与种子。
-- **每日迭代**：每天自动扩词/质检/推送，词数持续增长；未覆盖领域（军事、保险精算、人力资源、市场营销、心理学等）陆续补齐。
+- **v1（当前）**：28 领域、3262 词（常用 1298 / 非常用 1169 / 偏门 795）。全行业穷尽不可能一版完成——每个行业认真收都是几千词量级，v1 是结构与种子。
+- **每日迭代**：每天自动扩词/质检/推送，词数持续增长；未覆盖领域（军事、保险精算、市场营销等）陆续补齐。
 - **v2**：每词补案例与反例、提示词模板；跨领域多标签；二级子领域拆分。
 
 ## 贡献

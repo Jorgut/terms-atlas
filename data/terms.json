@@ -25294,5 +25294,805 @@
     "tier": "obscure",
     "definition": "本命之外同样喜欢的角色或偶像。",
     "agent_hint": "谈粉丝文化与同人活动时用"
+  },
+  {
+    "zh": "认知",
+    "en": "cognition",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "接收、加工、储存与运用信息的心智过程。",
+    "agent_hint": "谈思维与信息处理时用。"
+  },
+  {
+    "zh": "感知",
+    "en": "perception",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "感官接收外界刺激并形成觉察。",
+    "agent_hint": "谈感觉输入与觉察时用。"
+  },
+  {
+    "zh": "记忆",
+    "en": "memory",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "编码、储存与提取过去经验的能力。",
+    "agent_hint": "谈记与忘的机制时用。"
+  },
+  {
+    "zh": "注意力",
+    "en": "attention",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "把心理资源指向特定对象的过程。",
+    "agent_hint": "谈专注与分心时用。"
+  },
+  {
+    "zh": "情绪",
+    "en": "emotion",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "对刺激产生的短暂主观反应。",
+    "agent_hint": "谈喜怒哀惧等状态时用。"
+  },
+  {
+    "zh": "动机",
+    "en": "motivation",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "激发并维持行为指向目标的动力。",
+    "agent_hint": "谈人为何行动时用。"
+  },
+  {
+    "zh": "人格",
+    "en": "personality",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "相对稳定的思维、情感与行为模式。",
+    "agent_hint": "谈个体差异时用。"
+  },
+  {
+    "zh": "条件反射",
+    "en": "conditioned reflex",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "经学习形成的刺激与反应联结。",
+    "agent_hint": "谈巴甫洛夫式学习时用。"
+  },
+  {
+    "zh": "强化",
+    "en": "reinforcement",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "增加某行为再次发生概率的后果。",
+    "agent_hint": "谈行为塑造时用。"
+  },
+  {
+    "zh": "依恋",
+    "en": "attachment",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "个体与重要他人间的情感联结。",
+    "agent_hint": "谈亲密关系模式时用。"
+  },
+  {
+    "zh": "共情",
+    "en": "empathy",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "理解并感受他人情绪状态的能力。",
+    "agent_hint": "谈站在对方角度时用。"
+  },
+  {
+    "zh": "焦虑",
+    "en": "anxiety",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "对未来威胁的担忧与紧张状态。",
+    "agent_hint": "谈不安预期时用。"
+  },
+  {
+    "zh": "自尊",
+    "en": "self-esteem",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "对自身价值的总体评价。",
+    "agent_hint": "谈自我价值感时用。"
+  },
+  {
+    "zh": "归因",
+    "en": "attribution",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "解释行为或事件原因的过程。",
+    "agent_hint": "谈把成败归于何因时用。"
+  },
+  {
+    "zh": "刻板印象",
+    "en": "stereotype",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "对某群体特征的概括化信念。",
+    "agent_hint": "谈群体标签时用。"
+  },
+  {
+    "zh": "从众",
+    "en": "conformity",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "受群体影响而改变行为或信念。",
+    "agent_hint": "谈跟随多数人时用。"
+  },
+  {
+    "zh": "服从",
+    "en": "obedience",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "遵从权威指令而行动。",
+    "agent_hint": "谈权威影响时用。"
+  },
+  {
+    "zh": "态度",
+    "en": "attitude",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "对人、事、物较稳定的评价倾向。",
+    "agent_hint": "谈喜欢或反对倾向时用。"
+  },
+  {
+    "zh": "偏见",
+    "en": "prejudice",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "对某群体的预先负面态度。",
+    "agent_hint": "谈不公正预判时用。"
+  },
+  {
+    "zh": "意识",
+    "en": "consciousness",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "对自身与环境的觉知状态。",
+    "agent_hint": "谈清醒觉知时用。"
+  },
+  {
+    "zh": "行为主义",
+    "en": "behaviorism",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "以可观察行为为研究对象的取向。",
+    "agent_hint": "谈刺激反应学派时用。"
+  },
+  {
+    "zh": "精神分析",
+    "en": "psychoanalysis",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "强调潜意识与早年经验的理论取向。",
+    "agent_hint": "谈弗洛伊德学派时用。"
+  },
+  {
+    "zh": "认知失调",
+    "en": "cognitive dissonance",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "信念与行为不一致引发的不适。",
+    "agent_hint": "谈人如何自圆其说时用。"
+  },
+  {
+    "zh": "习得性无助",
+    "en": "learned helplessness",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "反复受挫后放弃尝试的状态。",
+    "agent_hint": "谈无力感形成时用。"
+  },
+  {
+    "zh": "自我效能感",
+    "en": "self-efficacy",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "相信自己能完成特定任务的程度。",
+    "agent_hint": "谈信心来源时用。"
+  },
+  {
+    "zh": "心理咨询",
+    "en": "psychological counseling",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "助人者协助来访者解决心理困扰。",
+    "agent_hint": "谈非药物助人服务时用。"
+  },
+  {
+    "zh": "心理治疗",
+    "en": "psychotherapy",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "用心理方法治疗心理障碍的过程。",
+    "agent_hint": "谈临床干预时用。"
+  },
+  {
+    "zh": "操作性条件作用",
+    "en": "operant conditioning",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "后果影响自发行为频率的学习。",
+    "agent_hint": "谈奖惩塑造行为时用。"
+  },
+  {
+    "zh": "经典条件作用",
+    "en": "classical conditioning",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "中性刺激与无条件刺激配对学习。",
+    "agent_hint": "谈联结学习时用。"
+  },
+  {
+    "zh": "观察学习",
+    "en": "observational learning",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "通过观察他人行为而学习。",
+    "agent_hint": "谈模仿榜样时用。"
+  },
+  {
+    "zh": "短时记忆",
+    "en": "short-term memory",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "短暂保持少量信息的记忆系统。",
+    "agent_hint": "谈即时保持容量时用。"
+  },
+  {
+    "zh": "长时记忆",
+    "en": "long-term memory",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "长期储存经验与知识的记忆系统。",
+    "agent_hint": "谈久远回忆时用。"
+  },
+  {
+    "zh": "工作记忆",
+    "en": "working memory",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "临时保持并操作信息的系统。",
+    "agent_hint": "谈边记边算时用。"
+  },
+  {
+    "zh": "内隐记忆",
+    "en": "implicit memory",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "无意识表现出的过去经验影响。",
+    "agent_hint": "谈不自觉的熟练时用。"
+  },
+  {
+    "zh": "外显记忆",
+    "en": "explicit memory",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "有意识回忆过去经验的记忆。",
+    "agent_hint": "谈主动想起时用。"
+  },
+  {
+    "zh": "旁观者效应",
+    "en": "bystander effect",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "在场者越多、个人越少施助的现象。",
+    "agent_hint": "谈责任分散场景时用。"
+  },
+  {
+    "zh": "基本归因错误",
+    "en": "fundamental attribution error",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "高估性格、低估情境的归因偏差。",
+    "agent_hint": "谈误判他人行为原因时用。"
+  },
+  {
+    "zh": "蔡格尼克效应",
+    "en": "Zeigarnik effect",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "未完成任务比已完成更易被记住。",
+    "agent_hint": "谈未竟事项惦记时用。"
+  },
+  {
+    "zh": "舌尖现象",
+    "en": "tip-of-the-tongue phenomenon",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "知道词却一时说不出的状态。",
+    "agent_hint": "谈话到嘴边想不起时用。"
+  },
+  {
+    "zh": "闪光灯记忆",
+    "en": "flashbulb memory",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "对重大事件细节的鲜明记忆。",
+    "agent_hint": "谈记得当时在哪时用。"
+  },
+  {
+    "zh": "虚假记忆",
+    "en": "false memory",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "记起未曾发生事件的记忆错觉。",
+    "agent_hint": "谈记忆不可靠时用。"
+  },
+  {
+    "zh": "源监测错误",
+    "en": "source monitoring error",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "记错信息来源的记忆错误。",
+    "agent_hint": "谈把听闻当亲历时用。"
+  },
+  {
+    "zh": "启动效应",
+    "en": "priming effect",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "先前刺激影响后续反应的现象。",
+    "agent_hint": "谈暗示铺垫作用时用。"
+  },
+  {
+    "zh": "斯特鲁普效应",
+    "en": "Stroop effect",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "词义与颜色冲突干扰命名的现象。",
+    "agent_hint": "谈认知冲突实验时用。"
+  },
+  {
+    "zh": "鸡尾酒会效应",
+    "en": "cocktail party effect",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "嘈杂中听见自己名字的选择性注意。",
+    "agent_hint": "谈选择性注意时用。"
+  },
+  {
+    "zh": "变化盲视",
+    "en": "change blindness",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "未察觉画面明显变化的现象。",
+    "agent_hint": "谈没看见变化时用。"
+  },
+  {
+    "zh": "非注意盲视",
+    "en": "inattentional blindness",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "专注一事而漏看眼前刺激。",
+    "agent_hint": "谈视而不见时用。"
+  },
+  {
+    "zh": "邓宁-克鲁格效应",
+    "en": "Dunning-Kruger effect",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "能力不足者高估自身能力的偏差。",
+    "agent_hint": "谈越不懂越自信时用。"
+  },
+  {
+    "zh": "确认偏误",
+    "en": "confirmation bias",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "只寻找支持已有信念信息的倾向。",
+    "agent_hint": "谈选择性找证据时用。"
+  },
+  {
+    "zh": "锚定效应",
+    "en": "anchoring effect",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "首个信息过度影响后续判断。",
+    "agent_hint": "谈先入数字带偏估计时用。"
+  },
+  {
+    "zh": "招聘",
+    "en": "recruitment",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "吸引、筛选与录用候选人的过程。",
+    "agent_hint": "谈招人流程时用。"
+  },
+  {
+    "zh": "初面",
+    "en": "first-round interview",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "招聘中首轮面谈评估候选人。",
+    "agent_hint": "谈第一轮面试时用。"
+  },
+  {
+    "zh": "简历",
+    "en": "resume",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "概述候选人经历与技能的文件。",
+    "agent_hint": "谈候选人材料时用。"
+  },
+  {
+    "zh": "绩效考核",
+    "en": "performance appraisal",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "评价员工工作成果与行为。",
+    "agent_hint": "谈周期评价时用。"
+  },
+  {
+    "zh": "薪酬",
+    "en": "compensation",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "员工因工作获得的报酬总称。",
+    "agent_hint": "谈工资奖金福利时用。"
+  },
+  {
+    "zh": "福利",
+    "en": "benefits",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "工资外提供的保障与待遇。",
+    "agent_hint": "谈五险一金等时用。"
+  },
+  {
+    "zh": "调薪",
+    "en": "salary adjustment",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "调整员工工资水平。",
+    "agent_hint": "谈涨薪或降薪时用。"
+  },
+  {
+    "zh": "离职",
+    "en": "resignation",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "员工结束与组织的雇佣关系。",
+    "agent_hint": "谈人员离开时用。"
+  },
+  {
+    "zh": "入职",
+    "en": "onboarding",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "新员工加入并融入组织的过程。",
+    "agent_hint": "谈新人报到融入时用。"
+  },
+  {
+    "zh": "试用期",
+    "en": "probation period",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "入职初期考察适配的阶段。",
+    "agent_hint": "谈转正前阶段时用。"
+  },
+  {
+    "zh": "劳动合同",
+    "en": "employment contract",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "约定劳动权利义务的合同。",
+    "agent_hint": "谈雇佣协议时用。"
+  },
+  {
+    "zh": "岗位说明书",
+    "en": "job description",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "写明岗位职责与任职要求的文件。",
+    "agent_hint": "谈岗位职责定义时用。"
+  },
+  {
+    "zh": "胜任力",
+    "en": "competency",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "达成高绩效所需的知识技能特质。",
+    "agent_hint": "谈岗位能力要求时用。"
+  },
+  {
+    "zh": "组织架构",
+    "en": "organizational structure",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "部门、岗位与汇报关系的安排。",
+    "agent_hint": "谈公司层级结构时用。"
+  },
+  {
+    "zh": "员工关系",
+    "en": "employee relations",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "组织与员工间关系的维护管理。",
+    "agent_hint": "谈劳资沟通时用。"
+  },
+  {
+    "zh": "企业文化",
+    "en": "corporate culture",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "组织共享的价值观与行为方式。",
+    "agent_hint": "谈组织氛围信念时用。"
+  },
+  {
+    "zh": "领导力",
+    "en": "leadership",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "影响并带领他人达成目标的能力。",
+    "agent_hint": "谈带团队能力时用。"
+  },
+  {
+    "zh": "激励",
+    "en": "incentive",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "激发员工积极性的措施。",
+    "agent_hint": "谈调动积极性时用。"
+  },
+  {
+    "zh": "团队建设",
+    "en": "team building",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "提升团队协作与凝聚力的活动。",
+    "agent_hint": "谈团建时用。"
+  },
+  {
+    "zh": "校招",
+    "en": "campus recruitment",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "面向应届毕业生的招聘。",
+    "agent_hint": "谈招应届生时用。"
+  },
+  {
+    "zh": "人力资源规划",
+    "en": "human resource planning",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "预测人力供需并制定配置计划。",
+    "agent_hint": "谈编制规划时用。"
+  },
+  {
+    "zh": "继任计划",
+    "en": "succession planning",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "为关键岗位储备接替人选。",
+    "agent_hint": "谈接班人储备时用。"
+  },
+  {
+    "zh": "人才盘点",
+    "en": "talent review",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "系统评估人才数量、质量与风险。",
+    "agent_hint": "谈摸清人才家底时用。"
+  },
+  {
+    "zh": "敬业度",
+    "en": "employee engagement",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "员工对工作的投入与承诺程度。",
+    "agent_hint": "谈员工投入状态时用。"
+  },
+  {
+    "zh": "内部推荐",
+    "en": "employee referral",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "由在职员工推荐候选人。",
+    "agent_hint": "谈内推渠道时用。"
+  },
+  {
+    "zh": "背景调查",
+    "en": "background check",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "核实候选人经历与记录。",
+    "agent_hint": "谈录用前核查时用。"
+  },
+  {
+    "zh": "录用通知",
+    "en": "offer letter",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "正式通知候选人录用条件的文件。",
+    "agent_hint": "谈发录用通知时用。"
+  },
+  {
+    "zh": "劳务派遣",
+    "en": "labor dispatch",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "派遣单位派员工到用工单位工作。",
+    "agent_hint": "谈派遣用工时用。"
+  },
+  {
+    "zh": "关键绩效指标",
+    "en": "key performance indicator",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "衡量关键成果的量化指标。",
+    "agent_hint": "谈绩效指标设定时用。"
+  },
+  {
+    "zh": "目标与关键成果",
+    "en": "objectives and key results",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "以目标和关键结果对齐工作。",
+    "agent_hint": "谈目标管理框架时用。"
+  },
+  {
+    "zh": "平衡计分卡",
+    "en": "balanced scorecard",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "从多维度衡量组织绩效的工具。",
+    "agent_hint": "谈战略绩效框架时用。"
+  },
+  {
+    "zh": "行为面试",
+    "en": "behavioral interview",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "以过去行为预测未来表现的面试。",
+    "agent_hint": "谈追问具体事例时用。"
+  },
+  {
+    "zh": "结构化面试",
+    "en": "structured interview",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "按统一问题与标准评估的面试。",
+    "agent_hint": "谈标准化面试时用。"
+  },
+  {
+    "zh": "无领导小组讨论",
+    "en": "leaderless group discussion",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "候选人分组讨论且无指定领导。",
+    "agent_hint": "谈群面测评时用。"
+  },
+  {
+    "zh": "能力模型",
+    "en": "competency model",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "岗位所需能力要素的集合框架。",
+    "agent_hint": "谈能力标准体系时用。"
+  },
+  {
+    "zh": "雇主品牌",
+    "en": "employer branding",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "组织作为雇主的形象与声誉。",
+    "agent_hint": "谈吸引人才形象时用。"
+  },
+  {
+    "zh": "人才地图",
+    "en": "talent mapping",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "绘制外部人才分布与竞争格局。",
+    "agent_hint": "谈寻访目标公司时用。"
+  },
+  {
+    "zh": "人才九宫格",
+    "en": "nine-box grid",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "以绩效与潜力两维盘点人才的矩阵。",
+    "agent_hint": "谈盘点分档行话时用。"
+  },
+  {
+    "zh": "高潜人才",
+    "en": "high-potential talent",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "被认为有晋升潜力的员工。",
+    "agent_hint": "谈高潜识别时用。"
+  },
+  {
+    "zh": "关键岗位",
+    "en": "critical position",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "对组织成败影响大的岗位。",
+    "agent_hint": "谈不可缺位岗位时用。"
+  },
+  {
+    "zh": "梯队建设",
+    "en": "talent pipeline",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "培养储备后备人才的体系。",
+    "agent_hint": "谈后备力量建设时用。"
+  },
+  {
+    "zh": "强制分布",
+    "en": "forced distribution",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "按比例强制划分绩效等级。",
+    "agent_hint": "谈绩效分档比例时用。"
+  },
+  {
+    "zh": "末位淘汰",
+    "en": "forced ranking",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "淘汰绩效排名末位员工的做法。",
+    "agent_hint": "谈排名淘汰时用。"
+  },
+  {
+    "zh": "心理契约",
+    "en": "psychological contract",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "员工与组织间未明言的期望。",
+    "agent_hint": "谈隐性期望落差时用。"
+  },
+  {
+    "zh": "组织承诺",
+    "en": "organizational commitment",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "员工认同并愿留在组织的程度。",
+    "agent_hint": "谈忠诚度机制时用。"
+  },
+  {
+    "zh": "工作倦怠",
+    "en": "job burnout",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "长期压力导致的耗竭状态。",
+    "agent_hint": "谈职业耗竭时用。"
+  },
+  {
+    "zh": "柯氏四级评估",
+    "en": "Kirkpatrick four-level evaluation",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "从反应到结果评估培训效果。",
+    "agent_hint": "谈培训效果评估时用。"
+  },
+  {
+    "zh": "人才库",
+    "en": "talent pool",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "储备候选人与后备人才的集合。",
+    "agent_hint": "谈候选人储备池时用。"
+  },
+  {
+    "zh": "离职率",
+    "en": "turnover rate",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "一定时期离职人数占平均人数比例。",
+    "agent_hint": "谈人员流动水平时用。"
+  },
+  {
+    "zh": "编制",
+    "en": "headcount",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "组织核定的人员数量额度。",
+    "agent_hint": "谈人员额度申请时用。"
   }
 ]
