@@ -42,11 +42,13 @@ def main():
         t for t in terms
         if (not q or q in t["zh"].lower() or q in t["en"].lower()
             or q in t["definition"].lower())
-        and (not args.domain or t["domain"] == args.domain)
+        and (not args.domain or t["domain"] == args.domain
+             or args.domain in t.get("also_domains", []))
         and (not args.tier or t["tier"] == args.tier)
     ]
     for t in hits[: args.limit]:
-        print(f"{t['zh']} / {t['en']}  [{t['domain']} · {t['tier']}]")
+        also = "".join(f" +{d}" for d in t.get("also_domains", []))
+        print(f"{t['zh']} / {t['en']}  [{t['domain']}{also} · {t['tier']}]")
         print(f"  {t['definition']}")
         print(f"  选用：{t['agent_hint']}")
     print(f"\n{len(hits)} hit(s), showing {min(len(hits), args.limit)}")

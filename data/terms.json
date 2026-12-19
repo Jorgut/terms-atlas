@@ -27,6 +27,9 @@
     "zh": "用户体验",
     "en": "User Experience (UX)",
     "domain": "design-space",
+    "also_domains": [
+      "product-cmf"
+    ],
     "tier": "common",
     "definition": "用户使用产品或进入空间后的整体感受与结果。",
     "agent_hint": "评价全过程是否顺畅好用时用。"
@@ -723,6 +726,9 @@
     "zh": "坪效",
     "en": "Sales per Unit Area",
     "domain": "design-space",
+    "also_domains": [
+      "hospitality-retail"
+    ],
     "tier": "uncommon",
     "definition": "单位面积在一定时间内产生的销售额。",
     "agent_hint": "比较门店面积产出时用。"
@@ -1355,6 +1361,9 @@
     "zh": "户型",
     "en": "Unit Layout",
     "domain": "architecture-interior",
+    "also_domains": [
+      "real-estate"
+    ],
     "tier": "common",
     "definition": "住宅内部房间构成与布局类型。",
     "agent_hint": "谈几室几厅与格局时用。"
@@ -3003,6 +3012,9 @@
     "zh": "表面处理",
     "en": "surface finish",
     "domain": "product-cmf",
+    "also_domains": [
+      "engineering-manufacturing"
+    ],
     "tier": "common",
     "definition": "改变材料表面外观与性能的加工。",
     "agent_hint": "谈工艺选择时用"
@@ -3123,6 +3135,9 @@
     "zh": "用户体验",
     "en": "user experience",
     "domain": "product-cmf",
+    "also_domains": [
+      "design-space"
+    ],
     "tier": "common",
     "definition": "用户使用产品全过程的感受总和。",
     "agent_hint": "谈产品评价维度时用"
@@ -3547,6 +3562,9 @@
     "zh": "钣金",
     "en": "sheet metal fabrication",
     "domain": "product-cmf",
+    "also_domains": [
+      "engineering-manufacturing"
+    ],
     "tier": "uncommon",
     "definition": "对金属板材切割折弯成型的加工。",
     "agent_hint": "谈机箱外壳制造时用"
@@ -5603,6 +5621,9 @@
     "zh": "受试者工作特征曲线",
     "en": "ROC Curve",
     "domain": "ai-data",
+    "also_domains": [
+      "healthcare"
+    ],
     "tier": "uncommon",
     "definition": "展示不同阈值下检出与误报权衡",
     "agent_hint": "评估二分类模型时用"
@@ -6427,6 +6448,9 @@
     "zh": "受试者工作特征曲线",
     "en": "Receiver Operating Characteristic Curve",
     "domain": "healthcare",
+    "also_domains": [
+      "ai-data"
+    ],
     "tier": "uncommon",
     "definition": "以敏感度对假阳性率作图评估诊断效能的曲线。",
     "agent_hint": "比较诊断阈值时用"
@@ -10059,6 +10083,9 @@
     "zh": "表面处理",
     "en": "surface treatment",
     "domain": "engineering-manufacturing",
+    "also_domains": [
+      "product-cmf"
+    ],
     "tier": "common",
     "definition": "改变零件表面性能的工艺统称",
     "agent_hint": "谈防腐耐磨外观时用"
@@ -10339,6 +10366,9 @@
     "zh": "钣金",
     "en": "sheet metal",
     "domain": "engineering-manufacturing",
+    "also_domains": [
+      "product-cmf"
+    ],
     "tier": "uncommon",
     "definition": "金属薄板加工成零件的工艺",
     "agent_hint": "谈机箱外壳制造时用"
@@ -10883,6 +10913,9 @@
     "zh": "充电桩",
     "en": "EV charging station",
     "domain": "energy-environment",
+    "also_domains": [
+      "automotive-transport"
+    ],
     "tier": "common",
     "definition": "为电动汽车充电的设备",
     "agent_hint": "谈新能源汽车配套时用"
@@ -11827,6 +11860,9 @@
     "zh": "仓储",
     "en": "storage",
     "domain": "agriculture-food",
+    "also_domains": [
+      "logistics-supply-chain"
+    ],
     "tier": "common",
     "definition": "农产品收获后的存放与保管。",
     "agent_hint": "写粮食流通环节时用。"
@@ -12939,6 +12975,9 @@
     "zh": "补货",
     "en": "restocking",
     "domain": "hospitality-retail",
+    "also_domains": [
+      "logistics-supply-chain"
+    ],
     "tier": "common",
     "definition": "向货架或门店补充商品。",
     "agent_hint": "写日常运营动作时用。"
@@ -12947,6 +12986,9 @@
     "zh": "缺货",
     "en": "out of stock",
     "domain": "hospitality-retail",
+    "also_domains": [
+      "logistics-supply-chain"
+    ],
     "tier": "common",
     "definition": "商品售罄无法供应。",
     "agent_hint": "写库存异常时用。"
@@ -13075,6 +13117,9 @@
     "zh": "坪效",
     "en": "sales per square meter",
     "domain": "hospitality-retail",
+    "also_domains": [
+      "design-space"
+    ],
     "tier": "uncommon",
     "definition": "单位营业面积产生的销售额。",
     "agent_hint": "比较门店效率时用。"
@@ -13619,6 +13664,9 @@
     "zh": "仓储",
     "en": "Warehousing",
     "domain": "logistics-supply-chain",
+    "also_domains": [
+      "agriculture-food"
+    ],
     "tier": "common",
     "definition": "货物入库保管、出库作业的环节",
     "agent_hint": "谈存货场所与库内作业时用"
@@ -13731,6 +13779,9 @@
     "zh": "补货",
     "en": "Replenishment",
     "domain": "logistics-supply-chain",
+    "also_domains": [
+      "hospitality-retail"
+    ],
     "tier": "common",
     "definition": "库存减少后补充货物的作业",
     "agent_hint": "谈门店或仓库补库存时用"
@@ -13915,6 +13966,9 @@
     "zh": "缺货",
     "en": "Stockout",
     "domain": "logistics-supply-chain",
+    "also_domains": [
+      "hospitality-retail"
+    ],
     "tier": "common",
     "definition": "需要时无货可供的状态",
     "agent_hint": "谈断货损失与补货时用"
@@ -16923,6 +16977,9 @@
     "zh": "配音",
     "en": "dubbing",
     "domain": "music-film",
+    "also_domains": [
+      "games-anime"
+    ],
     "tier": "common",
     "definition": "为画面角色录制或替换人声的工作。",
     "agent_hint": "谈声音表演时用"
@@ -19435,6 +19492,9 @@
     "zh": "拼团",
     "en": "Join-in tour",
     "domain": "travel-hotel",
+    "also_domains": [
+      "games-anime"
+    ],
     "tier": "obscure",
     "definition": "将散客拼成一团共同出游的组织方式。",
     "agent_hint": "散客产品说明时用。"
@@ -19555,6 +19615,9 @@
     "zh": "户型",
     "en": "floor plan type",
     "domain": "real-estate",
+    "also_domains": [
+      "architecture-interior"
+    ],
     "tier": "common",
     "definition": "住宅内部房间构成与布局形式，如三室两厅。",
     "agent_hint": "描述居住格局与家庭匹配时用。"
@@ -20531,6 +20594,9 @@
     "zh": "充电桩",
     "en": "charging pile",
     "domain": "automotive-transport",
+    "also_domains": [
+      "energy-environment"
+    ],
     "tier": "common",
     "definition": "为电动车补充电能的固定充电设备。",
     "agent_hint": "谈补能基础设施时用。"
@@ -24587,6 +24653,9 @@
     "zh": "配音",
     "en": "Voice Acting",
     "domain": "games-anime",
+    "also_domains": [
+      "music-film"
+    ],
     "tier": "common",
     "definition": "为角色录制台词声音的表演工作。",
     "agent_hint": "谈动画番剧与制作播出时用"
@@ -25275,6 +25344,9 @@
     "zh": "拼团",
     "en": "Group Order",
     "domain": "games-anime",
+    "also_domains": [
+      "travel-hotel"
+    ],
     "tier": "obscure",
     "definition": "多人合拼购买周边以分摊费用。",
     "agent_hint": "谈周边商品与收藏交易时用"

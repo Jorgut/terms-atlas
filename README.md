@@ -58,6 +58,8 @@ python3 tools/search.py --list-domains
 
 三层收录：**常用 common**（保底沟通）· **非常用 uncommon**（显专业）· **偏门 obscure**（真行话，解决“说不出的那个细节”，不是编造）。
 
+可选字段 `also_domains`：同一术语真实适用于多个领域时互指对方领域（如坪效 design-space ↔ hospitality-retail），不删词、不重复计数；`tools/search.py --domain` 会一并命中。数据完整性用 `python3 tools/validate.py` 全量校验（字段/层级/长度/重复键/also_domains 互指/domains 与 JSON 一致）。
+
 ## 28 个领域
 
 | 领域 | 词数 | 领域 | 词数 |
@@ -88,7 +90,8 @@ skills/terms-atlas/       Agent Skill 安装包
 data/terms.json           全量结构化词表（3262 词）
 domains/*.md              28 个领域的人类可读词表
 examples.md               三个行业的完整使用示例
-tools/search.py           命令行查词（零依赖）
+tools/search.py           命令行查词（零依赖，--domain 含 also_domains）
+tools/validate.py         全量数据校验（零依赖）
 stats-report.md           收录统计与 QA 报告
 ```
 
@@ -96,7 +99,7 @@ stats-report.md           收录统计与 QA 报告
 
 - **v1（当前）**：28 领域、3262 词（常用 1298 / 非常用 1169 / 偏门 795）。全行业穷尽不可能一版完成——每个行业认真收都是几千词量级，v1 是结构与种子。
 - **每日迭代**：每天自动扩词/质检/推送，词数持续增长；未覆盖领域（军事、保险精算、市场营销等）陆续补齐。
-- **v2**：每词补案例与反例、提示词模板；跨领域多标签；二级子领域拆分。
+- **v2**：每词补案例与反例、提示词模板；跨领域多标签（2026-12-19 起以可选 also_domains 落地，先覆盖 12 组真同义跨领域词）；二级子领域拆分。
 
 ## 贡献
 

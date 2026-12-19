@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-19 结构
+
+- 跨领域多标签落地：新增可选字段 `also_domains`，12 组真同义跨领域词（用户体验、坪效、户型、表面处理、钣金、受试者工作特征曲线、充电桩、仓储、补货、缺货、配音、拼团，共 24 条）双向互指；不删词、总词数仍 3262、28 领域
+- 新增 `tools/validate.py` 全量校验（字段/层级/长度/重复键/also_domains 互指/domains 与 JSON 计数及词集一致）；`tools/search.py --domain` 一并命中 also_domains
+- SKILL.md（两份）与 CONTRIBUTING.md 领域数 26 → 28；SKILL 增加跨领域同词只选一次的规则
+
 ## 2026-12-18 扩词
 
 - 新增心理学 psychology、人力资源 human-resources 两个未覆盖领域，各 50 词（常用 20 / 非常用 17 / 偏门 13）
