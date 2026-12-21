@@ -26166,5 +26166,645 @@
     "tier": "obscure",
     "definition": "组织核定的人员数量额度。",
     "agent_hint": "谈人员额度申请时用。"
+  },
+  {
+    "zh": "智力",
+    "en": "intelligence",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "学习、推理与适应环境的心智能力。",
+    "agent_hint": "谈认知能力高低时用。"
+  },
+  {
+    "zh": "创造力",
+    "en": "creativity",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "产生新颖且有价值想法的能力。",
+    "agent_hint": "谈创新产出能力时用。"
+  },
+  {
+    "zh": "压力",
+    "en": "stress",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "要求超过应对资源时产生的紧张状态。",
+    "agent_hint": "谈负荷与紧张反应时用。"
+  },
+  {
+    "zh": "恐惧",
+    "en": "fear",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "面对明确威胁时的回避性情绪。",
+    "agent_hint": "谈怕具体对象或情境时用。"
+  },
+  {
+    "zh": "愤怒",
+    "en": "anger",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "目标受阻或被冒犯时产生的攻击性情绪。",
+    "agent_hint": "谈生气与冲突反应时用。"
+  },
+  {
+    "zh": "快乐",
+    "en": "happiness",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "需求满足时产生的积极情绪体验。",
+    "agent_hint": "谈愉悦与满足感时用。"
+  },
+  {
+    "zh": "习惯",
+    "en": "habit",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "经重复形成、近乎自动执行的行为模式。",
+    "agent_hint": "谈自动化的日常行为时用。"
+  },
+  {
+    "zh": "潜意识",
+    "en": "subconscious",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "未进入觉知但影响行为的心理内容。",
+    "agent_hint": "谈说不清的内在驱动时用。"
+  },
+  {
+    "zh": "自我",
+    "en": "ego",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "精神分析中协调本我与现实的部分。",
+    "agent_hint": "谈理性调节冲动时用。"
+  },
+  {
+    "zh": "本我",
+    "en": "id",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "精神分析中追求即时满足的原始冲动部分。",
+    "agent_hint": "谈本能欲望驱动时用。"
+  },
+  {
+    "zh": "超我",
+    "en": "superego",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "精神分析中内化的道德与规范部分。",
+    "agent_hint": "谈良心与道德约束时用。"
+  },
+  {
+    "zh": "气质",
+    "en": "temperament",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "与生俱来的情绪反应强度与速度倾向。",
+    "agent_hint": "谈天生性情差异时用。"
+  },
+  {
+    "zh": "思维",
+    "en": "thinking",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "运用概念与推理加工信息的过程。",
+    "agent_hint": "谈推理与判断过程时用。"
+  },
+  {
+    "zh": "想象",
+    "en": "imagination",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "在头脑中构建未亲历形象与情境的能力。",
+    "agent_hint": "谈构想画面与情景时用。"
+  },
+  {
+    "zh": "感觉",
+    "en": "sensation",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "感官对刺激最初步的觉察。",
+    "agent_hint": "谈冷热明暗等原始感受时用。"
+  },
+  {
+    "zh": "心理健康",
+    "en": "mental health",
+    "domain": "psychology",
+    "tier": "common",
+    "definition": "情绪、认知与社会功能良好的状态。",
+    "agent_hint": "谈整体心理状态时用。"
+  },
+  {
+    "zh": "人本主义心理学",
+    "en": "humanistic psychology",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "强调自由意志、成长与自我实现的取向。",
+    "agent_hint": "谈马斯洛、罗杰斯学派时用。"
+  },
+  {
+    "zh": "格式塔心理学",
+    "en": "Gestalt psychology",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "强调知觉整体大于部分之和的取向。",
+    "agent_hint": "谈完形组织原则时用。"
+  },
+  {
+    "zh": "认知心理学",
+    "en": "cognitive psychology",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "研究注意、记忆、语言等心智过程的分支。",
+    "agent_hint": "谈信息加工研究时用。"
+  },
+  {
+    "zh": "发展心理学",
+    "en": "developmental psychology",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "研究个体一生心理变化的分支。",
+    "agent_hint": "谈年龄阶段发展时用。"
+  },
+  {
+    "zh": "社会心理学",
+    "en": "social psychology",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "研究他人如何影响个体思维与行为的分支。",
+    "agent_hint": "谈群体与人际影响时用。"
+  },
+  {
+    "zh": "临床心理学",
+    "en": "clinical psychology",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "评估与治疗心理障碍的专业分支。",
+    "agent_hint": "谈心理障碍诊疗时用。"
+  },
+  {
+    "zh": "心理测量学",
+    "en": "psychometrics",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "研究心理测验编制与量化评估的学科。",
+    "agent_hint": "谈量表质量与测评方法时用。"
+  },
+  {
+    "zh": "信度",
+    "en": "reliability",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "测量结果一致、稳定的程度。",
+    "agent_hint": "谈量表测得稳不稳时用。"
+  },
+  {
+    "zh": "效度",
+    "en": "validity",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "测量工具真正测到目标构念的程度。",
+    "agent_hint": "谈量表测得准不准时用。"
+  },
+  {
+    "zh": "常模",
+    "en": "norm",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "代表性样本的测验分数分布参照标准。",
+    "agent_hint": "谈分数与同龄人比时用。"
+  },
+  {
+    "zh": "投射测验",
+    "en": "projective test",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "用模糊刺激引出被试内在投射的测验。",
+    "agent_hint": "谈罗夏墨迹等测验时用。"
+  },
+  {
+    "zh": "认知行为疗法",
+    "en": "cognitive behavioral therapy",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "通过改变认知与行为缓解心理问题的疗法。",
+    "agent_hint": "谈CBT干预时用。"
+  },
+  {
+    "zh": "正念",
+    "en": "mindfulness",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "不加评判地觉察当下经验的练习。",
+    "agent_hint": "谈专注当下练习时用。"
+  },
+  {
+    "zh": "移情",
+    "en": "transference",
+    "domain": "psychology",
+    "tier": "uncommon",
+    "definition": "把对重要他人的情感转移到治疗师身上。",
+    "agent_hint": "谈咨询关系中的情感投射时用。"
+  },
+  {
+    "zh": "逆火效应",
+    "en": "backfire effect",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "纠正信息反而强化原有错误信念的现象。",
+    "agent_hint": "谈辟谣越辟越信时用。"
+  },
+  {
+    "zh": "计划谬误",
+    "en": "planning fallacy",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "系统性低估任务所需时间的倾向。",
+    "agent_hint": "谈排期总超期时用。"
+  },
+  {
+    "zh": "巴纳姆效应",
+    "en": "Barnum effect",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "把笼统描述当作精准描述自己的倾向。",
+    "agent_hint": "谈星座运势为何准时用。"
+  },
+  {
+    "zh": "皮格马利翁效应",
+    "en": "Pygmalion effect",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "高期望促使被期望者表现提升的现象。",
+    "agent_hint": "谈教师期望效应时用。"
+  },
+  {
+    "zh": "反安慰剂效应",
+    "en": "nocebo effect",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "因负面预期而出现真实不适的现象。",
+    "agent_hint": "谈越担心副作用越难受时用。"
+  },
+  {
+    "zh": "斯坦福监狱实验",
+    "en": "Stanford prison experiment",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "模拟监狱中角色迅速支配行为的经典实验。",
+    "agent_hint": "谈情境与角色权力时用。"
+  },
+  {
+    "zh": "米尔格拉姆实验",
+    "en": "Milgram experiment",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "普通人服从权威施加电击的经典实验。",
+    "agent_hint": "谈权威服从研究时用。"
+  },
+  {
+    "zh": "波波玩偶实验",
+    "en": "Bobo doll experiment",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "儿童模仿成人攻击玩偶行为的经典实验。",
+    "agent_hint": "谈观察学习证据时用。"
+  },
+  {
+    "zh": "陌生情境测验",
+    "en": "strange situation procedure",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "通过分离重聚评估婴儿依恋类型的程序。",
+    "agent_hint": "谈依恋分类测评时用。"
+  },
+  {
+    "zh": "述情障碍",
+    "en": "alexithymia",
+    "domain": "psychology",
+    "tier": "obscure",
+    "definition": "难以识别与表达自身情绪的特质。",
+    "agent_hint": "谈说不清感受时用。"
+  },
+  {
+    "zh": "考勤",
+    "en": "attendance",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "记录员工出勤、迟到与缺勤的管理。",
+    "agent_hint": "谈打卡与出勤统计时用。"
+  },
+  {
+    "zh": "加班",
+    "en": "overtime",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "在标准工时之外延长工作时间。",
+    "agent_hint": "谈超时工作与加班费时用。"
+  },
+  {
+    "zh": "年假",
+    "en": "annual leave",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "员工每年享有的带薪休假。",
+    "agent_hint": "谈带薪假期天数时用。"
+  },
+  {
+    "zh": "病假",
+    "en": "sick leave",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "因病请假休养的假期。",
+    "agent_hint": "谈生病缺勤时用。"
+  },
+  {
+    "zh": "产假",
+    "en": "maternity leave",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "女职工生育期间的法定假期。",
+    "agent_hint": "谈生育休假权益时用。"
+  },
+  {
+    "zh": "辞退",
+    "en": "dismissal",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "用人单位依法解除与员工的劳动关系。",
+    "agent_hint": "谈公司主动解除合同时用。"
+  },
+  {
+    "zh": "裁员",
+    "en": "layoff",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "因经营原因批量削减员工。",
+    "agent_hint": "谈规模性减员时用。"
+  },
+  {
+    "zh": "转正",
+    "en": "employment confirmation",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "试用期满后正式成为正式员工。",
+    "agent_hint": "谈试用期转正式时用。"
+  },
+  {
+    "zh": "笔试",
+    "en": "written test",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "用书面答题评估候选人能力的环节。",
+    "agent_hint": "谈招聘笔试环节时用。"
+  },
+  {
+    "zh": "薪资",
+    "en": "salary",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "员工因工作获得的货币报酬。",
+    "agent_hint": "谈工资水平时用。"
+  },
+  {
+    "zh": "奖金",
+    "en": "bonus",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "与绩效或业绩挂钩的额外报酬。",
+    "agent_hint": "谈浮动奖励发放时用。"
+  },
+  {
+    "zh": "补贴",
+    "en": "allowance",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "针对餐食、交通等项目的补助款项。",
+    "agent_hint": "谈津贴补助构成时用。"
+  },
+  {
+    "zh": "社保",
+    "en": "social insurance",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "养老、医疗等法定社会保险的统称。",
+    "agent_hint": "谈五险缴纳时用。"
+  },
+  {
+    "zh": "实习生",
+    "en": "intern",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "在企业短期实习学习的学生或新人。",
+    "agent_hint": "谈实习岗位人员时用。"
+  },
+  {
+    "zh": "工会",
+    "en": "labor union",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "代表职工权益的群众组织。",
+    "agent_hint": "谈职工维权组织时用。"
+  },
+  {
+    "zh": "员工手册",
+    "en": "employee handbook",
+    "domain": "human-resources",
+    "tier": "common",
+    "definition": "汇编公司制度与行为规范的文件。",
+    "agent_hint": "谈入职制度告知时用。"
+  },
+  {
+    "zh": "职位分析",
+    "en": "job analysis",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "系统收集岗位职责与任职要求的过程。",
+    "agent_hint": "谈岗位画像梳理时用。"
+  },
+  {
+    "zh": "工作评价",
+    "en": "job evaluation",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "比较岗位相对价值以定薪酬等级的方法。",
+    "agent_hint": "谈岗位价值排序时用。"
+  },
+  {
+    "zh": "薪酬体系",
+    "en": "compensation structure",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "薪酬构成、等级与调整规则的整体设计。",
+    "agent_hint": "谈薪酬框架设计时用。"
+  },
+  {
+    "zh": "宽带薪酬",
+    "en": "broadbanding",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "合并薪酬等级、拉宽每级薪幅的做法。",
+    "agent_hint": "谈少等级宽薪幅时用。"
+  },
+  {
+    "zh": "长期激励",
+    "en": "long-term incentive",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "与多年业绩绑定的激励安排。",
+    "agent_hint": "谈留住核心人才时用。"
+  },
+  {
+    "zh": "股权激励",
+    "en": "equity incentive",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "以股份或期权激励员工的安排。",
+    "agent_hint": "谈员工持股激励时用。"
+  },
+  {
+    "zh": "绩效改进计划",
+    "en": "performance improvement plan",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "为绩效不达标者设定的限期改进方案。",
+    "agent_hint": "谈PIP流程时用。"
+  },
+  {
+    "zh": "目标管理",
+    "en": "management by objectives",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "上下级共同制定并考核目标的管理方式。",
+    "agent_hint": "谈MBO目标体系时用。"
+  },
+  {
+    "zh": "360度反馈",
+    "en": "360-degree feedback",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "由上级、同级、下级等多方评价的方法。",
+    "agent_hint": "谈多源评估时用。"
+  },
+  {
+    "zh": "轮岗",
+    "en": "job rotation",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "员工在不同岗位间定期轮换锻炼。",
+    "agent_hint": "谈跨岗历练安排时用。"
+  },
+  {
+    "zh": "职业生涯规划",
+    "en": "career planning",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "规划个人职业路径与发展步骤。",
+    "agent_hint": "谈员工发展路径时用。"
+  },
+  {
+    "zh": "双通道晋升",
+    "en": "dual career ladder",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "管理与专业两条并行晋升通道。",
+    "agent_hint": "谈专家线晋升时用。"
+  },
+  {
+    "zh": "组织发展",
+    "en": "organizational development",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "通过干预提升组织效能的专业工作。",
+    "agent_hint": "谈OD变革干预时用。"
+  },
+  {
+    "zh": "变革管理",
+    "en": "change management",
+    "domain": "human-resources",
+    "tier": "uncommon",
+    "definition": "推动组织变革落地并减少阻力的管理。",
+    "agent_hint": "谈转型落地推进时用。"
+  },
+  {
+    "zh": "人才密度",
+    "en": "talent density",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "团队中高绩效人才所占的比例。",
+    "agent_hint": "谈团队含金量时用。"
+  },
+  {
+    "zh": "薪酬带宽",
+    "en": "pay band width",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "同一薪酬等级最高与最低的跨度。",
+    "agent_hint": "谈薪级幅度设计时用。"
+  },
+  {
+    "zh": "薪酬比较比率",
+    "en": "compa-ratio",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "个人薪资与所在薪级中位值的比值。",
+    "agent_hint": "谈薪资在带宽中位置时用。"
+  },
+  {
+    "zh": "全面薪酬",
+    "en": "total rewards",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "现金、福利、发展等全部回报的打包概念。",
+    "agent_hint": "谈整体回报包时用。"
+  },
+  {
+    "zh": "十三薪",
+    "en": "thirteenth-month salary",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "年底多发一个月工资的惯例做法。",
+    "agent_hint": "谈年终多发一月薪时用。"
+  },
+  {
+    "zh": "五险一金",
+    "en": "five insurances and one fund",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "五项社保加住房公积金的合称。",
+    "agent_hint": "谈法定福利构成时用。"
+  },
+  {
+    "zh": "企业年金",
+    "en": "enterprise annuity",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "企业自愿建立的补充养老保险。",
+    "agent_hint": "谈补充养老福利时用。"
+  },
+  {
+    "zh": "员工援助计划",
+    "en": "employee assistance program",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "为员工提供心理与生活支持的福利项目。",
+    "agent_hint": "谈EAP服务时用。"
+  },
+  {
+    "zh": "心理安全感",
+    "en": "psychological safety",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "团队中敢发言不怕被惩罚的氛围。",
+    "agent_hint": "谈团队敢说真话时用。"
+  },
+  {
+    "zh": "遗憾离职",
+    "en": "regretted attrition",
+    "domain": "human-resources",
+    "tier": "obscure",
+    "definition": "公司不希望发生的高价值员工离职。",
+    "agent_hint": "谈核心人才流失时用。"
   }
 ]
